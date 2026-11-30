@@ -4,7 +4,7 @@
 |---|---|---|
 | Web app (Next.js) | Vercel | `apps/web` |
 | API + voice server + Redis | Render | `render.yaml` (Blueprint) |
-| Database + login | Supabase (hosted) | `packages/db/migrations/001-008` |
+| Database + login | Supabase (hosted) | `packages/db/all_migrations.sql` (001-011) |
 | Phone calls | Twilio (or Exotel) | env vars on Render |
 
 Live frontend: https://voiceai-web-gamma.vercel.app (Vercel project `voiceai-web`).

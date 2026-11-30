@@ -51,7 +51,7 @@ cp .env.example .env
 ```
 
 ### 4. Set up database
-Run the SQL files in `packages/db/migrations/` in order (001-008) in your Supabase SQL editor.
+Run the SQL files in `packages/db/migrations/` in order (001-011; or paste `packages/db/all_migrations.sql` once) in your Supabase SQL editor.
 
 ### 5. Start all services
 ```bash
